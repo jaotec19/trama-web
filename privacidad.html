@@ -1,10 +1,230 @@
 <!doctype html>
-<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Cómo Trama usa, guarda y sincroniza tus tareas, identidad y datos de Google."><meta name="color-scheme" content="dark light"><title>Política de privacidad · Trama</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="estilos.css"><link rel="canonical" href="https://trama.jaotec.site/privacidad.html"><meta property="og:title" content="Política de privacidad · Trama"><meta property="og:description" content="Cómo Trama usa, guarda y sincroniza tus tareas, identidad y datos de Google."><meta property="og:type" content="website"><meta property="og:url" content="https://trama.jaotec.site/privacidad.html"></head><body><a class="skip" href="#contenido">Saltar al contenido</a><div class="wrap"><header><a class="brand" href="index.html"><img src="favicon.svg" width="36" height="36" alt="">trama<span>.</span></a><nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="index.html#descargas">Descargas</a><a href="privacidad.html">Privacidad</a><a href="condiciones.html">Condiciones</a></nav><a class="contact" href="mailto:jaohouse@gmail.com">Contacto ↗</a></header><main id="contenido"><article class="legal"><span class="eyebrow">TUS DATOS, CON CLARIDAD</span><h1>Política de privacidad</h1><p>Actualización: 27 de diciembre de 2026. Aplicable a Trama Windows 0.4.0, Trama Android 0.1.0 y este sitio informativo.</p><div class="notice"><p><strong>Trama permite trabajar localmente.</strong> Conectar Google y activar la sincronización son decisiones opcionales y separadas. Si las activás, el tablero se intercambia usando el espacio privado de Trama en tu cuenta de Google Drive.</p></div>
-<h2>1. Proyecto y contacto</h2><p>Trama es un proyecto personal de JAOTEC. Para consultas sobre esta política, acceso, eliminación o soporte, escribí a <a href="mailto:jaohouse@gmail.com">jaohouse@gmail.com</a>. El contacto público del proyecto atiende esas solicitudes; no publiques contraseñas ni tokens al solicitar ayuda.</p>
-<h2>2. Datos que utiliza la aplicación</h2><ul><li><strong>Tablero:</strong> títulos, notas, estado, prioridad, fechas y horas, anticipación y preferencias de aviso por tarea.</li><li><strong>Preferencias locales:</strong> temas, colores, ajustes de avisos, borradores del editor y, en Windows, tu elección de iniciar con el sistema.</li><li><strong>Si conectás Google:</strong> correo e identificador de la cuenta para reconocerla y evitar mezclar tableros de cuentas distintas; autorización necesaria para acceder al espacio privado de la aplicación.</li><li><strong>Si activás Drive:</strong> operaciones del tablero, versiones, identificadores de tareas y dispositivo, marcas de sincronización y operaciones de eliminación para reconciliar los cambios.</li></ul>
-<h2>3. Para qué se usan</h2><p>Los datos permiten guardar, mostrar, editar y organizar tareas; programar avisos; recuperar borradores; identificar la cuenta elegida; y sincronizar tus dispositivos conservando los cambios y sus diferencias. Trama no incorpora publicidad ni analítica propia de comportamiento y no vende los datos del tablero. Las versiones descritas no envían las tareas a servicios de inteligencia artificial ni las utilizan para entrenar modelos.</p>
-<h2>4. Permisos de Google</h2><p>La conexión solicita <code>openid</code> e identificación por correo para reconocer la cuenta y <code>https://www.googleapis.com/auth/drive.appdata</code> para gestionar los archivos privados de Trama en Drive. Este último permiso no concede acceso general a tus documentos, correo de Gmail, contactos o calendario. La integración con Google Calendar no está incluida en estas versiones.</p><p>Google gestiona la pantalla de autorización. Trama no te pide ni guarda la contraseña de Google. El uso de los datos de las API de Google se limita a las funciones descriptas y debe respetar la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noreferrer">Política de Datos de Usuario de los Servicios de API de Google</a>, incluidos sus requisitos de Uso Limitado.</p>
-<h2>5. Dónde se guardan y cómo se transfieren</h2><p>Las tareas se guardan en una base local de cada dispositivo. Los temas y borradores se conservan en su almacenamiento local. En Windows, la autorización persistida se cifra mediante DPAPI del usuario del sistema. En Android, Google Play Services administra la autorización; Trama utiliza el token temporalmente en su parte nativa y conserva sólo la identificación mínima de la cuenta en su almacenamiento privado.</p><p>Si activás la sincronización, se envían por HTTPS títulos, notas y demás datos del tablero en paquetes del historial a la carpeta privada de Trama en tu propio Drive. Es un espacio oculto para el uso de la aplicación, no una carpeta pública. Cada cuenta mantiene sus propios datos. El proyecto no utiliza un servidor central propio de tableros y el desarrollador no recibe automáticamente una copia de tus tareas ni tokens.</p><p>La sincronización no añade cifrado de extremo a extremo al contenido guardado en Drive. La seguridad también depende del dispositivo, de tu cuenta y de las medidas del proveedor.</p>
-<h2>6. Proveedores y comunicación</h2><p>Google interviene cuando autorizás o utilizás Drive, conforme a sus <a href="https://policies.google.com/privacy" rel="noreferrer">políticas de privacidad</a>. Android, Google Play Services y los componentes de visualización del sistema pueden realizar tratamientos propios del proveedor. Si enviás un correo al proyecto, se reciben la dirección del remitente y el contenido que compartas para responder a tu solicitud.</p><p>Este sitio está preparado para alojarse en GitHub Pages. GitHub registra direcciones IP de visitantes por motivos de seguridad, según su <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">política de privacidad</a>. El dominio se administra en Cloudflare; si se habilita su proxy u otros servicios de tráfico, Cloudflare también interviene conforme a su <a href="https://www.cloudflare.com/privacypolicy/" rel="noreferrer">política</a>. Estas páginas no incorporan formularios de registro, cookies propias de seguimiento, publicidad, fuentes remotas ni scripts de analítica.</p>
-<h2>7. Conservación y eliminación</h2><p>Las tareas y preferencias locales se conservan mientras permanezca el perfil de la aplicación. La sincronización mantiene un historial de operaciones y versiones que no se purga automáticamente. Eliminar una tarea la retira del tablero y transmite una operación de eliminación; sus versiones anteriores pueden seguir presentes en el historial privado de Drive.</p><p><strong>Pausar la sincronización o quitar la cuenta de Trama no borra ese historial ni las tareas locales.</strong> Para retirar el acceso de Google podés usar <a href="https://myaccount.google.com/connections" rel="noreferrer">las conexiones de tu cuenta</a>. Para eliminar el espacio privado remoto, usá las opciones de gestión de datos de aplicaciones de Google Drive que ofrezca tu cuenta. El borrado local y remoto deben coordinarse con los dispositivos desconectados o la sincronización detenida, para evitar intercambios posteriores de cambios pendientes. Escribí al contacto si necesitás instrucciones para tu instalación.</p><p>Desinstalar o borrar los datos de Android puede eliminar cambios locales todavía no enviados. Desinstalar Windows puede conservar su perfil. Revocar permisos no equivale a borrar los datos que ya existen. No se ofrece en esta versión un botón único de eliminación completa en todos los dispositivos.</p>
-<h2>8. Tus decisiones y cambios</h2><p>Podés usar el tablero sin Google, pausar Drive, quitar la cuenta local o gestionar sus permisos en Google; también podés modificar o eliminar tareas y ajustar los avisos. Las solicitudes dirigidas al proyecto se atienden según la información que el proyecto efectivamente conserva; no podemos borrar directamente archivos de tu Drive sin tu intervención ni acceder a una cuenta que no administramos.</p><p>Si cambian las funciones o el uso de datos, esta política debe actualizarse y, cuando corresponda, solicitarse nuevamente el consentimiento antes de un uso diferente. La fecha al inicio identifica esta versión.</p><p><a href="index.html">← Volver a Trama</a> · <a href="condiciones.html">Condiciones de uso</a></p></article></main><footer><div><a class="brand" href="index.html"><img src="favicon.svg" width="30" height="30" alt="">trama<span>.</span></a><p>JAOTEC - App Creada con AI no apta para comercializar</p></div><div><nav aria-label="Enlaces del pie"><a href="index.html">Inicio</a><a href="index.html#descargas">Descargas</a><a href="privacidad.html">Privacidad</a><a href="condiciones.html">Condiciones</a></nav><a href="mailto:jaohouse@gmail.com">jaohouse@gmail.com</a></div></footer></div></body></html>
+<html lang="es-AR">
+    <!-- Metadatos, vista previa al compartir y recursos comunes. -->
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Cómo Trama usa, guarda y sincroniza tus tareas, identidad y datos de Google."
+        />
+        <meta name="color-scheme" content="dark light" />
+        <title>Política de privacidad · Trama</title>
+        <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+        <link rel="stylesheet" href="estilos.css" />
+        <link rel="canonical" href="https://trama.jaotec.site/privacidad.html" />
+        <meta property="og:title" content="Política de privacidad · Trama" />
+        <meta
+            property="og:description"
+            content="Cómo Trama usa, guarda y sincroniza tus tareas, identidad y datos de Google."
+        />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://trama.jaotec.site/privacidad.html" />
+    </head>
+    <body>
+        <a class="skip" href="#contenido">Saltar al contenido</a>
+        <div class="wrap">
+            <!-- Identidad del proyecto y navegación principal. -->
+            <header>
+                <a class="brand" href="index.html"
+                    ><img src="favicon.svg" width="36" height="36" alt="" />trama<span>.</span></a
+                >
+                <nav aria-label="Navegación principal">
+                    <a href="index.html">Inicio</a><a href="index.html#descargas">Descargas</a
+                    ><a href="privacidad.html">Privacidad</a
+                    ><a href="condiciones.html">Condiciones</a>
+                </nav>
+                <a class="contact" href="mailto:jaohouse@gmail.com">Contacto ↗</a>
+            </header>
+            <!-- Contenido principal. El enlace de accesibilidad salta hasta aquí. -->
+            <main id="contenido">
+                <article class="legal">
+                    <span class="eyebrow">TUS DATOS, CON CLARIDAD</span>
+                    <h1>Política de privacidad</h1>
+                    <p>
+                        Actualización: 27 de diciembre de 2026. Aplicable a Trama Windows 0.4.0,
+                        Trama Android 0.1.0 y este sitio informativo.
+                    </p>
+                    <div class="notice">
+                        <p>
+                            <strong>Trama permite trabajar localmente.</strong> Conectar Google y
+                            activar la sincronización son decisiones opcionales y separadas. Si las
+                            activás, el tablero se intercambia usando el espacio privado de Trama en
+                            tu cuenta de Google Drive.
+                        </p>
+                    </div>
+                    <h2>1. Proyecto y contacto</h2>
+                    <p>
+                        Trama es un proyecto personal de JAOTEC. Para consultas sobre esta política,
+                        acceso, eliminación o soporte, escribí a
+                        <a href="mailto:jaohouse@gmail.com">jaohouse@gmail.com</a>. El contacto
+                        público del proyecto atiende esas solicitudes; no publiques contraseñas ni
+                        tokens al solicitar ayuda.
+                    </p>
+                    <h2>2. Datos que utiliza la aplicación</h2>
+                    <ul>
+                        <li>
+                            <strong>Tablero:</strong> títulos, notas, estado, prioridad, fechas y
+                            horas, anticipación y preferencias de aviso por tarea.
+                        </li>
+                        <li>
+                            <strong>Preferencias locales:</strong> temas, colores, ajustes de
+                            avisos, borradores del editor y, en Windows, tu elección de iniciar con
+                            el sistema.
+                        </li>
+                        <li>
+                            <strong>Si conectás Google:</strong> correo e identificador de la cuenta
+                            para reconocerla y evitar mezclar tableros de cuentas distintas;
+                            autorización necesaria para acceder al espacio privado de la aplicación.
+                        </li>
+                        <li>
+                            <strong>Si activás Drive:</strong> operaciones del tablero, versiones,
+                            identificadores de tareas y dispositivo, marcas de sincronización y
+                            operaciones de eliminación para reconciliar los cambios.
+                        </li>
+                    </ul>
+                    <h2>3. Para qué se usan</h2>
+                    <p>
+                        Los datos permiten guardar, mostrar, editar y organizar tareas; programar
+                        avisos; recuperar borradores; identificar la cuenta elegida; y sincronizar
+                        tus dispositivos conservando los cambios y sus diferencias. Trama no
+                        incorpora publicidad ni analítica propia de comportamiento y no vende los
+                        datos del tablero. Las versiones descritas no envían las tareas a servicios
+                        de inteligencia artificial ni las utilizan para entrenar modelos.
+                    </p>
+                    <h2>4. Permisos de Google</h2>
+                    <p>
+                        La conexión solicita <code>openid</code> e identificación por correo para
+                        reconocer la cuenta y
+                        <code>https://www.googleapis.com/auth/drive.appdata</code> para gestionar
+                        los archivos privados de Trama en Drive. Este último permiso no concede
+                        acceso general a tus documentos, correo de Gmail, contactos o calendario. La
+                        integración con Google Calendar no está incluida en estas versiones.
+                    </p>
+                    <p>
+                        Google gestiona la pantalla de autorización. Trama no te pide ni guarda la
+                        contraseña de Google. El uso de los datos de las API de Google se limita a
+                        las funciones descriptas y debe respetar la
+                        <a
+                            href="https://developers.google.com/terms/api-services-user-data-policy"
+                            rel="noreferrer"
+                            >Política de Datos de Usuario de los Servicios de API de Google</a
+                        >, incluidos sus requisitos de Uso Limitado.
+                    </p>
+                    <h2>5. Dónde se guardan y cómo se transfieren</h2>
+                    <p>
+                        Las tareas se guardan en una base local de cada dispositivo. Los temas y
+                        borradores se conservan en su almacenamiento local. En Windows, la
+                        autorización persistida se cifra mediante DPAPI del usuario del sistema. En
+                        Android, Google Play Services administra la autorización; Trama utiliza el
+                        token temporalmente en su parte nativa y conserva sólo la identificación
+                        mínima de la cuenta en su almacenamiento privado.
+                    </p>
+                    <p>
+                        Si activás la sincronización, se envían por HTTPS títulos, notas y demás
+                        datos del tablero en paquetes del historial a la carpeta privada de Trama en
+                        tu propio Drive. Es un espacio oculto para el uso de la aplicación, no una
+                        carpeta pública. Cada cuenta mantiene sus propios datos. El proyecto no
+                        utiliza un servidor central propio de tableros y el desarrollador no recibe
+                        automáticamente una copia de tus tareas ni tokens.
+                    </p>
+                    <p>
+                        La sincronización no añade cifrado de extremo a extremo al contenido
+                        guardado en Drive. La seguridad también depende del dispositivo, de tu
+                        cuenta y de las medidas del proveedor.
+                    </p>
+                    <h2>6. Proveedores y comunicación</h2>
+                    <p>
+                        Google interviene cuando autorizás o utilizás Drive, conforme a sus
+                        <a href="https://policies.google.com/privacy" rel="noreferrer"
+                            >políticas de privacidad</a
+                        >. Android, Google Play Services y los componentes de visualización del
+                        sistema pueden realizar tratamientos propios del proveedor. Si enviás un
+                        correo al proyecto, se reciben la dirección del remitente y el contenido que
+                        compartas para responder a tu solicitud.
+                    </p>
+                    <p>
+                        Este sitio está preparado para alojarse en GitHub Pages. GitHub registra
+                        direcciones IP de visitantes por motivos de seguridad, según su
+                        <a
+                            href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                            rel="noreferrer"
+                            >política de privacidad</a
+                        >. El dominio se administra en Cloudflare; si se habilita su proxy u otros
+                        servicios de tráfico, Cloudflare también interviene conforme a su
+                        <a href="https://www.cloudflare.com/privacypolicy/" rel="noreferrer"
+                            >política</a
+                        >. Estas páginas no incorporan formularios de registro, cookies propias de
+                        seguimiento, publicidad, fuentes remotas ni scripts de analítica.
+                    </p>
+                    <h2>7. Conservación y eliminación</h2>
+                    <p>
+                        Las tareas y preferencias locales se conservan mientras permanezca el perfil
+                        de la aplicación. La sincronización mantiene un historial de operaciones y
+                        versiones que no se purga automáticamente. Eliminar una tarea la retira del
+                        tablero y transmite una operación de eliminación; sus versiones anteriores
+                        pueden seguir presentes en el historial privado de Drive.
+                    </p>
+                    <p>
+                        <strong
+                            >Pausar la sincronización o quitar la cuenta de Trama no borra ese
+                            historial ni las tareas locales.</strong
+                        >
+                        Para retirar el acceso de Google podés usar
+                        <a href="https://myaccount.google.com/connections" rel="noreferrer"
+                            >las conexiones de tu cuenta</a
+                        >. Para eliminar el espacio privado remoto, usá las opciones de gestión de
+                        datos de aplicaciones de Google Drive que ofrezca tu cuenta. El borrado
+                        local y remoto deben coordinarse con los dispositivos desconectados o la
+                        sincronización detenida, para evitar intercambios posteriores de cambios
+                        pendientes. Escribí al contacto si necesitás instrucciones para tu
+                        instalación.
+                    </p>
+                    <p>
+                        Desinstalar o borrar los datos de Android puede eliminar cambios locales
+                        todavía no enviados. Desinstalar Windows puede conservar su perfil. Revocar
+                        permisos no equivale a borrar los datos que ya existen. No se ofrece en esta
+                        versión un botón único de eliminación completa en todos los dispositivos.
+                    </p>
+                    <h2>8. Tus decisiones y cambios</h2>
+                    <p>
+                        Podés usar el tablero sin Google, pausar Drive, quitar la cuenta local o
+                        gestionar sus permisos en Google; también podés modificar o eliminar tareas
+                        y ajustar los avisos. Las solicitudes dirigidas al proyecto se atienden
+                        según la información que el proyecto efectivamente conserva; no podemos
+                        borrar directamente archivos de tu Drive sin tu intervención ni acceder a
+                        una cuenta que no administramos.
+                    </p>
+                    <p>
+                        Si cambian las funciones o el uso de datos, esta política debe actualizarse
+                        y, cuando corresponda, solicitarse nuevamente el consentimiento antes de un
+                        uso diferente. La fecha al inicio identifica esta versión.
+                    </p>
+                    <p>
+                        <a href="index.html">← Volver a Trama</a> ·
+                        <a href="condiciones.html">Condiciones de uso</a>
+                    </p>
+                </article>
+            </main>
+            <!-- Firma del proyecto, contacto y documentos públicos. -->
+            <footer>
+                <div>
+                    <a class="brand" href="index.html"
+                        ><img src="favicon.svg" width="30" height="30" alt="" />trama<span
+                            >.</span
+                        ></a
+                    >
+                    <p>JAOTEC - App Creada con AI no apta para comercializar</p>
+                </div>
+                <div>
+                    <nav aria-label="Enlaces del pie">
+                        <a href="index.html">Inicio</a><a href="index.html#descargas">Descargas</a
+                        ><a href="privacidad.html">Privacidad</a
+                        ><a href="condiciones.html">Condiciones</a>
+                    </nav>
+                    <a href="mailto:jaohouse@gmail.com">jaohouse@gmail.com</a>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>
